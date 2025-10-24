@@ -1,0 +1,16 @@
+{
+  "name": "senior-product-engineer",
+  "version": "1.0.0",
+  "description": "HTML sanitization interview task",
+  "main": "htmlSanitize.js",
+  "scripts": {
+    "start": "node htmlSanitize.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["interview", "refactoring", "html-sanitization"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "sanitize-html": "^2.13.0"
+  }
+}
