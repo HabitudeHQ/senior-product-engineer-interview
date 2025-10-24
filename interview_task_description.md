@@ -29,6 +29,8 @@ Refactor the `HTMLSanitize` function into a set of well-structured, reusable fun
 
 To get you started, here's a representative input that the function should handle:
 
+**Note** - although the function currently handles a combination of email addresses and phone numbers, this is never the reality. You can assume either a list of emails OR a list of phone numbers, never a combination of both.
+
 ```javascript
 const exampleInput = {
   to: "user@example.com|^^|another.user@test.com|^^|invalid-email",
