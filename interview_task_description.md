@@ -111,27 +111,27 @@ const exampleInput = {
 
 Your submission will be evaluated on:
 
-### Code Quality (40%)
+### Code Quality
 
 - Clear separation of concerns
 - Appropriate function naming and structure
 - Code readability and documentation
 - Proper error handling
 
-### Reusability (20%)
+### Reusability
 
 - Functions are generic and could be used elsewhere
 - Minimal coupling between components
 - Configuration over hard-coding where appropriate
 
-### Testing (30%)
+### Testing
 
 - Comprehensive test coverage
 - Tests cover happy paths, edge cases, and error conditions
 - Tests are well-organized and documented
 - Use of appropriate testing patterns
 
-### Technical Decision Making (10%)
+### Technical Decision Making
 
 - Thoughtful choices about what to extract vs. what to keep together
 - Appropriate balance between DRY and clarity
