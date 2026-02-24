@@ -1,6 +1,6 @@
 # ***DEPRECATED*** Senior Product Engineer Interview Task: HTMLSanitize Refactoring
 
-## Replaced with the [NEW (2026) Senior Product Engineer Interview Task] (https://github.com/HabitudeHQ/new-senior-product-engineer-interview)
+## Replaced with the [ NEW (2026) Senior Product Engineer Interview Task ](https://github.com/HabitudeHQ/new-senior-product-engineer-interview)
 This original task was designed to be completed async, ahead of a second interview.  Arbor is now moving to in-interview techical tasks.  DO NOT use this (old) version without approval from your line manager.
 
 ## Overview
